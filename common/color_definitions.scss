@@ -22,4 +22,8 @@ $unread-indicator-color: if(
   --border-color: #{$border-color};
   --separator-color: #{$separator-color};
   --unread-indicator-color: #{$unread-indicator-color};
+
+  // Core moved read topic titles to primary-high (discourse/discourse#47863), which
+  // is nearly indistinguishable from unread titles on Away and Home Colors
+  --title-color--read: var(--primary-medium);
 }
